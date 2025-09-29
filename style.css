@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins";
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    /* padding-top: 2rem;   */
+    text-transform: uppercase;
+    overflow-x: hidden;
+}
+
+header {
+    background: linear-gradient(150deg, #7400b8 0%, #64dfdf 100%);
+  color: white;
+  text-align: center;
+  padding: 2rem;
+  align-items: center;
+  gap: 2rem;
+  /* margin-top: 2rem; */
+  width: 100%;
+  cursor: pointer;
+}
+
+.container {
+    width: 50%;
+    background-color: #2b2d42;
+    display: grid;
+    grid-template: "header header" 100px
+                    "aside main" 100px
+                    "nav main" 100px
+                    "footer footer" 100px
+                    / 1fr 1fr;
+    
+    /* grid-template-columns: 1fr 1fr;
+    grid-template-rows: repeat(4, 120px);
+    gap: 5px;
+    grid-template-areas: 
+    "header header"
+    "aside main"
+    "nav main"
+    "footer footer"; */
+}
+
+header, aside, nav, main, footer {
+    display: grid;
+    place-content: center;
+    font-size: 2rem;
+    font-weight: 600;
+    border: 2px solid;
+}
+
+header {
+    grid-area: header;
+    background: #f6e5f9;
+    color: purple;
+    border-color: purple;
+}
+
+aside {
+    grid-area: aside;
+    background: #d8ecff;
+    color: #0047ab;
+    border-color: #0047ab;
+}
+
+nav {
+    grid-area: nav;
+    background: #fbdada;
+    color: red;
+    border-color: red;
+}
+
+main {
+    grid-area: main;
+    background: #fdf0dc;
+    color: #e67e22;
+    border-color: #e67e22;
+}
+
+footer {
+    grid-area: footer;
+    background: #d8f3e3;
+    color: green;
+    border-color: green;
+}
+
+.footer-page {
+    background: linear-gradient(135deg, #7400b8 0%, #64dfdf 100%);
+  color: white;
+  text-align: center;
+  font-size: 1rem;
+  padding: 1.5rem;
+  margin-top: 2rem;
+  width: 100%;
+  cursor: pointer;
+}
